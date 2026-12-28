@@ -4,6 +4,12 @@
 @import "shadcn/tailwind.css";
 @import "@fontsource-variable/geist";
 
+/*
+ * Bundle toast styles instead of relying on the <style> element Sonner injects
+ * at runtime, which the production CSP (style-src-elem 'self') blocks.
+ */
+@import "sonner/dist/styles.css";
+
 /* Tell Tailwind to apply dark variants under the .dark class. */
 @custom-variant dark (&:where(.dark, .dark *));
 
